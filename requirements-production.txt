@@ -1,0 +1,5 @@
+# PostgreSQL / Render: rama Django LTS.
+Django==5.2.20
+-r requirements-common.txt
+psycopg[binary]>=3.2,<4
+gunicorn>=23,<24

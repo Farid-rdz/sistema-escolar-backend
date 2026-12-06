@@ -1,0 +1,3 @@
+# Entorno local XAMPP/MariaDB del curso.
+Django==5.0.2
+-r requirements-common.txt
